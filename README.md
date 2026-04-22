@@ -1,7 +1,7 @@
 
 # Secure Calculator in Ur/Web
 
-This repository contains a simple calculator web application implemented in **Ur/Web** for coursework in **Secure Systems and Open-Source Intelligence**.
+This repository contains a simple calculator web application implemented in Ur/Web.
 
 ## Overview
 
