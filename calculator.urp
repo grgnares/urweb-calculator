@@ -1,0 +1,4 @@
+rewrite url Calculator/main
+allow  url /
+
+calculator
